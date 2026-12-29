@@ -1,0 +1,14 @@
+{
+  "name": "dossierkit",
+  "version": "0.1.1",
+  "description": "PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF pages and merge files with a table of contents and bookmarks. Rebuild page numbers after replacements. Process files locally.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/dossierkit.html",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "repository": "https://github.com/gifts1912/pdf-binder-bookmarks-dossierkit",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}
