@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "dossierkit",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF pages and merge files with a table of contents and bookmarks. Rebuild page numbers after replacements. Process files locally.",
       "author": {
         "name": "Zhiyuan Vision",

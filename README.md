@@ -8,6 +8,8 @@ PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF pages
 
 ## Try it in DeepSeek Harness
 
+Use **English** or **中文** in the local workspace to switch the interface. Saved projects keep their original contents.
+
 Three records and three files still leave record 008 without a retrieval report.
 
 [See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-dossierkit-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dossierkit) · [Grant closeout](https://www.zhiyuanv.com/en/deepseek-harness-dossier-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dossierkit) · [Practice files](https://www.zhiyuanv.com/assets/harness/dossierkit-example.zip)
@@ -21,13 +23,13 @@ Three records and three files still leave record 008 without a retrieval report.
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
 
 ```sh
-dsh plugin --profile web add dsh-pdf-binder-bookmarks-dossierkit@0.1.1
+dsh plugin --profile web add dsh-pdf-binder-bookmarks-dossierkit@0.1.2
 ```
 
 For the desktop app, start the app once and quit it completely before running the desktop command.
 
 ```sh
-dsh plugin --profile desktop add dsh-pdf-binder-bookmarks-dossierkit@0.1.1
+dsh plugin --profile desktop add dsh-pdf-binder-bookmarks-dossierkit@0.1.2
 ```
 
 Open a local workspace and look for `/dossierkit`. Try the built-in example before choosing files. The panel uses Chinese labels. The example is isolated from your projects.
@@ -50,9 +52,9 @@ Adding one page shifts every subsequent reference. Verify signatures and validit
 Use Node.js 24 or later. The first invocation downloads the versioned package from npm. Run an example, list the supported input shapes or start the local workspace.
 
 ```sh
-npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.1 demo --json
-npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.1 examples --json
-npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.1 serve --open
+npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.2 demo --json
+npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.2 examples --json
+npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.2 serve --open
 ```
 
 For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client accepts JSON, merge the entry into the existing server list. Do not replace other server entries.
@@ -64,7 +66,7 @@ For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client a
       "command": "npx",
       "args": [
         "-y",
-        "pdf-binder-bookmarks-dossierkit-mcp@0.1.1",
+        "pdf-binder-bookmarks-dossierkit-mcp@0.1.2",
         "mcp"
       ]
     }
@@ -100,9 +102,9 @@ Files are processed on this computer. Use copies for review. Projects and versio
 在 DeepSeek Harness 中选择与使用环境对应的一条命令，安装后重启。打开本地工作区，输入 `/dossierkit`，点击「体验示例」。也可用 Node.js 24 或更高版本启动独立页面。
 
 ```sh
-dsh plugin --profile web add dsh-pdf-binder-bookmarks-dossierkit@0.1.1
-dsh plugin --profile desktop add dsh-pdf-binder-bookmarks-dossierkit@0.1.1
-npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.1 serve --open
+dsh plugin --profile web add dsh-pdf-binder-bookmarks-dossierkit@0.1.2
+dsh plugin --profile desktop add dsh-pdf-binder-bookmarks-dossierkit@0.1.2
+npx -y pdf-binder-bookmarks-dossierkit-mcp@0.1.2 serve --open
 ```
 
 首次安装需要联网。本机保留项目和版本文件。使用模型前确认宿主的数据发送设置。提交前逐项复核，保留未确认项。反馈时使用虚构数据，避免上传含个人信息的原件。
@@ -122,7 +124,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[AI Chat History & Session Handoff · WarmPass](https://github.com/gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass)** — AI 对话历史续聊与会话迁移 · WarmPass
 
 <details>
-<summary>All 48 plugins · 全部 48 个插件</summary>
+<summary>All 55 plugins · 全部 55 个插件</summary>
 
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
@@ -165,6 +167,13 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[Grant Budget & Justification · GrantBudget](https://github.com/gifts1912/grant-budget-calculator-grantbudget)** — 科研经费预算与预算说明 · GrantBudget
 - **[Grant Number & Funding Check · GrantTrack](https://github.com/gifts1912/grant-number-funding-check-granttrack)** — 基金号核对与科研成果核验 · GrantTrack
 - **[Statistics Check & P-value Review · StatProof](https://github.com/gifts1912/p-value-statistics-check-statproof)** — 论文统计复核与p值复算 · StatProof
+- **[Scheduled Task Monitor · RunWatch](https://github.com/gifts1912/runwatch)** — 定时任务巡检 · RunWatch
+- **[Word Mail Merge · BatchDoc](https://github.com/gifts1912/batchdoc)** — Word 批量套打 · BatchDoc
+- **[Disk Space Monitor · DiskRadar](https://github.com/gifts1912/diskradar)** — 磁盘空间监控 · DiskRadar
+- **[Assignment Submission Tracker · CollectCheck](https://github.com/gifts1912/collectcheck)** — 作业收交统计 · CollectCheck
+- **[Manuscript Revision Review · RevisionCheck](https://github.com/gifts1912/revisioncheck)** — 论文返修核查 · RevisionCheck
+- **[MCP Configuration Audit · ToolScope](https://github.com/gifts1912/toolscope)** — MCP 工具配置诊断 · ToolScope
+- **[Agent Approval Inbox · ActionInbox](https://github.com/gifts1912/actioninbox)** — 智能体审批收件箱 · ActionInbox
 - **[Demo Video Maker & Screen Recorder · DemoRedo](https://github.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo)** — 产品演示视频制作与自动录屏 · DemoRedo
 
 </details>

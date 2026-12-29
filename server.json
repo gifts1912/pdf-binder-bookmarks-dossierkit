@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/dossierkit",
   "title": "PDF Binder & Bookmarks · DossierKit",
   "description": "PDF Binder & Bookmarks — Check missing evidence",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/dossierkit.html",
   "repository": {
     "url": "https://github.com/gifts1912/pdf-binder-bookmarks-dossierkit",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "pdf-binder-bookmarks-dossierkit-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },

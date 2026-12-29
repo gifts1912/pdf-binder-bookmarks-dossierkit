@@ -1,5 +1,9 @@
 # DossierKit
 
+## 0.1.2
+
+Open the plugin from a new right sidebar tab in DeepSeek Harness. Fix the blocked desktop panel and link the practice files. Switch between English and Chinese in the local workspace.
+
 ## 0.1.1
 
 PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF pages and merge files with a table of contents and bookmarks. Rebuild page numbers after replacements. Process files locally.
