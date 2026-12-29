@@ -6,6 +6,16 @@ PDF Binder & Bookmarks: Check missing evidence against a roster, match PDF pages
 
 ![PDF Binder & Bookmarks · DossierKit — local example with English captions](https://www.zhiyuanv.com/gifs/demo-dossierkit-en.gif)
 
+## Try it in DeepSeek Harness
+
+Three records and three files still leave record 008 without a retrieval report.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-dossierkit-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dossierkit) · [Grant closeout](https://www.zhiyuanv.com/en/deepseek-harness-dossier-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dossierkit) · [Practice files](https://www.zhiyuanv.com/assets/harness/dossierkit-example.zip)
+
+3 项业绩和 3 个文件不代表齐全。示例中的 008 仍缺检索报告。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-dossierkit-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dossierkit) · [结题与成果归档](https://www.zhiyuanv.com/deepseek-harness-dossier-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dossierkit) · [练习包](https://www.zhiyuanv.com/assets/harness/dossierkit-example.zip)
+
 ## Install
 
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
