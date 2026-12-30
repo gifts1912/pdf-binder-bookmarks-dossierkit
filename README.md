@@ -180,3 +180,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示缺件总数、目录和分卷页数，预览 3 项业绩与证明页的配对。Pro 可展开剩余映射、对比补件版本或生成带目录和书签的完整 PDF。 **¥39.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Preview three evidence matches free. Pro includes all matches and the final PDF. **CNY 39.9/year** for DossierKit only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
