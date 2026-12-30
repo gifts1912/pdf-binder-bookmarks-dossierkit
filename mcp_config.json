@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "pdf-binder-bookmarks-dossierkit-mcp@0.1.4",
+        "pdf-binder-bookmarks-dossierkit-mcp@0.1.5",
         "mcp"
       ]
     }
